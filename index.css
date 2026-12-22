@@ -1,0 +1,54 @@
+.resume{
+    background-color: white;
+    max-width: 90%;
+    padding: 35px;
+    font-family: 'Times New Roman', Times, serif;
+}
+h2{
+    color: rgb(20, 210, 235);
+    text-decoration: underline;
+}
+h3{
+    color:  red;
+    text-decoration: underline;
+}
+.contect{
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0,1fr));
+    gap: 15px 20px;
+    align-items: center;
+    margin-bottom: 30px;
+}
+@media(max-width: 600px){
+    .resume{
+        width: 100%;
+        max-width: 100%;
+        padding: 18px 16px;
+        box-sizing: border-box;
+    }
+    .contect{
+        grid-template-columns: 1fr;
+        gap: 10px;
+        margin-bottom: 20px;
+    }
+    .contect > * {
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+    h2{
+        font-size: 1.25rem;
+    }
+    h3{
+        font-size: 1.05rem;
+    }
+    p,
+    li,
+    a {
+        font-size: 0.95rem;
+        overflow-wrap: anywhere;
+    }
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+}
